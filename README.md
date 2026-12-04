@@ -18,7 +18,7 @@ Evidencia de Pruebas
 
 1. Métricas de Evaluación en Google Colab
 
-![Métricas de evaluación en Google Colab](matrices_confusion-1.png)
+![Métricas de evaluación en Google Colab](matrices_confusion.png)
 
 2. Clasificador Funcionando en Streamlit
 
