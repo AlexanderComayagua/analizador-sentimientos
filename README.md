@@ -8,11 +8,11 @@ Servicio web interactivo de Procesamiento de Lenguaje Natural (NLP) desarrollado
 
 Enlaces
 
-Dataset en Kaggle: Amazon Fine Food Reviews
+Dataset en Kaggle: [Amazon Fine Food Reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
 
-Notebook en Google Colab: Ver Notebook en Google Colab
+Notebook en Google Colab: [Ver Notebook en Google Colab](https://colab.research.google.com/drive/1hYyeVVU4UyypGKDkaQGZyex8XoSYgUxH?usp=sharing)
 
-Aplicación en Streamlit: Abrir Aplicación Web
+Aplicación en Streamlit: [Abrir Aplicación Web](https://cristopherflores2029-reviews.streamlit.app/)
 
 Evidencia de Pruebas
 
